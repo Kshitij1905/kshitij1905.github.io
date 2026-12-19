@@ -2,7 +2,7 @@
 // "answer" is the index (0-3) of the correct option.
 window.QUIZZES = [
   {
-    id: "riddles",
+    id: "riddles", classic: true,
     title: "Classic Riddles",
     category: "Logic",
     emoji: "🧩",
@@ -22,7 +22,7 @@ window.QUIZZES = [
     ]
   },
   {
-    id: "math-brain",
+    id: "math-brain", classic: true,
     title: "Math Brain",
     category: "Numbers",
     emoji: "🔢",
@@ -42,7 +42,7 @@ window.QUIZZES = [
     ]
   },
   {
-    id: "general-knowledge",
+    id: "general-knowledge", classic: true,
     title: "General Knowledge",
     category: "Trivia",
     emoji: "🌍",
@@ -62,7 +62,7 @@ window.QUIZZES = [
     ]
   },
   {
-    id: "science",
+    id: "science", classic: true,
     title: "Science Check",
     category: "Science",
     emoji: "🔬",
@@ -82,7 +82,7 @@ window.QUIZZES = [
     ]
   },
   {
-    id: "word-play",
+    id: "word-play", classic: true,
     title: "Word Play",
     category: "Words",
     emoji: "🔤",
@@ -102,7 +102,7 @@ window.QUIZZES = [
     ]
   },
   {
-    id: "hard-teasers",
+    id: "hard-teasers", classic: true,
     title: "Hard Brain Teasers",
     category: "Logic",
     emoji: "🧠",
@@ -122,27 +122,7 @@ window.QUIZZES = [
     ]
   },
   {
-    id: "history",
-    title: "History Highlights",
-    category: "History",
-    emoji: "🏛️",
-    difficulty: "Medium",
-    description: "Empires, inventions and turning points that shaped the world.",
-    questions: [
-      { q: "In which year did World War II end?", options: ["1918", "1939", "1945", "1950"], answer: 2, why: "It ended in 1945, in Europe in May and in Asia in September." },
-      { q: "Who was the first person to walk on the Moon?", options: ["Buzz Aldrin", "Yuri Gagarin", "Neil Armstrong", "John Glenn"], answer: 2, why: "Neil Armstrong stepped onto the Moon on 20 July 1969." },
-      { q: "Which ancient civilisation built the pyramids of Giza?", options: ["Romans", "Egyptians", "Greeks", "Mayans"], answer: 1, why: "They were built by the ancient Egyptians around 4,500 years ago." },
-      { q: "Who was the first President of the United States?", options: ["Abraham Lincoln", "Thomas Jefferson", "George Washington", "John Adams"], answer: 2, why: "George Washington took office in 1789." },
-      { q: "In which year did India become independent?", options: ["1942", "1947", "1950", "1962"], answer: 1, why: "India gained independence on 15 August 1947." },
-      { q: "Who invented the printing press with movable metal type in Europe?", options: ["Johannes Gutenberg", "Isaac Newton", "Galileo Galilei", "Martin Luther"], answer: 0, why: "Gutenberg built his press in Mainz around 1440." },
-      { q: "The Berlin Wall fell in which year?", options: ["1985", "1989", "1991", "1995"], answer: 1, why: "It came down on 9 November 1989." },
-      { q: "Julius Caesar was a leader of which ancient power?", options: ["Ottoman Empire", "Persian Empire", "Rome", "Mongol Empire"], answer: 2, why: "Caesar led the Roman Republic shortly before it became the Roman Empire." },
-      { q: "Who is known for leading India's non-violent freedom movement?", options: ["Jawaharlal Nehru", "Mahatma Gandhi", "Subhas Chandra Bose", "B. R. Ambedkar"], answer: 1, why: "Gandhi made non-violent resistance (satyagraha) the core of the movement." },
-      { q: "Which ship sank on its first voyage in 1912?", options: ["Lusitania", "Titanic", "Mayflower", "Bismarck"], answer: 1, why: "The Titanic hit an iceberg on 14 April 1912 and sank early the next morning." }
-    ]
-  },
-  {
-    id: "geography",
+    id: "geography", classic: true,
     title: "World Geography",
     category: "Geography",
     emoji: "🗺️",
@@ -161,9 +141,10 @@ window.QUIZZES = [
       { q: "What is the smallest country in the world?", options: ["Monaco", "Vatican City", "San Marino", "Malta"], answer: 1, why: "Vatican City is about 0.44 square kilometres." }
     ]
   },
-  // ---------- Tier 2: Thinker (50+ points) ----------
+  // ---------- Tier 2: Thinker ----------
   {
     id: "expert-logic",
+    cover: "linear-gradient(135deg,#475569,#a855f7)",
     tier: 2,
     title: "Expert Logic",
     category: "Logic",
@@ -188,140 +169,168 @@ window.QUIZZES = [
       { q: "What comes next: 3, 9, 27, 81, ...?", options: ["162", "243", "216", "324"], answer: 1, why: "Each term is multiplied by 3. 81 × 3 = 243." }
     ]
   },
+
   {
-    id: "history-deep",
+    id: "pattern-master",
     tier: 2,
-    title: "History Deep Dive",
-    category: "History",
-    emoji: "📜",
+    title: "Pattern Master",
+    category: "Logic",
+    emoji: "🔣",
+    cover: "linear-gradient(135deg,#0ea5e9,#6366f1)",
     difficulty: "Hard",
-    description: "15 questions on revolutions, empires and the people behind them.",
+    description: "15 sequences that get sneakier as you go. Find the rule, find the next one.",
     questions: [
-      { q: "In which year did the French Revolution begin?", options: ["1689", "1776", "1789", "1815"], answer: 2, why: "It began in 1789 with the storming of the Bastille on 14 July." },
-      { q: "Who founded the Maurya Empire?", options: ["Ashoka", "Chandragupta Maurya", "Bindusara", "Harsha"], answer: 1, why: "Chandragupta Maurya founded it around 321 BCE. Ashoka was his grandson." },
-      { q: "In which year was the Magna Carta sealed?", options: ["1066", "1215", "1415", "1492"], answer: 1, why: "King John agreed to it at Runnymede in 1215." },
-      { q: "Who was the first woman to win a Nobel Prize?", options: ["Marie Curie", "Mother Teresa", "Rosalind Franklin", "Ada Lovelace"], answer: 0, why: "Marie Curie shared the 1903 Nobel Prize in Physics, and won Chemistry in 1911." },
-      { q: "Who won the Battle of Plassey in 1757?", options: ["The Marathas", "The Mughals", "The British East India Company", "The French"], answer: 2, why: "Robert Clive's victory gave the Company control of Bengal." },
-      { q: "Which dynasty built most of the Great Wall of China that stands today?", options: ["Qin", "Han", "Tang", "Ming"], answer: 3, why: "The famous brick-and-stone sections are mostly Ming dynasty work (1368–1644)." },
-      { q: "Who wrote The Communist Manifesto with Friedrich Engels?", options: ["Vladimir Lenin", "Karl Marx", "Joseph Stalin", "Leon Trotsky"], answer: 1, why: "Marx and Engels published it in 1848." },
-      { q: "The Cold War was mainly between the USA and which country?", options: ["China", "Germany", "The Soviet Union", "Japan"], answer: 2, why: "It was a standoff between the USA and the USSR from about 1947 to 1991." },
-      { q: "Which Mughal emperor built the Taj Mahal?", options: ["Akbar", "Babur", "Aurangzeb", "Shah Jahan"], answer: 3, why: "Shah Jahan built it in memory of his wife Mumtaz Mahal." },
-      { q: "In which city was Archduke Franz Ferdinand assassinated in 1914?", options: ["Vienna", "Sarajevo", "Belgrade", "Berlin"], answer: 1, why: "His killing in Sarajevo set off the chain of events that led to World War I." },
-      { q: "In which country did the Renaissance begin?", options: ["France", "England", "Italy", "Spain"], answer: 2, why: "It started in Italian cities like Florence in the 14th century." },
-      { q: "Which ancient people wrote in cuneiform?", options: ["Egyptians", "Sumerians", "Romans", "Aztecs"], answer: 1, why: "Sumerians in Mesopotamia pressed wedge-shaped marks into clay tablets." },
-      { q: "Who was India's first Prime Minister?", options: ["Sardar Patel", "Jawaharlal Nehru", "Rajendra Prasad", "Indira Gandhi"], answer: 1, why: "Nehru served from 1947 until 1964." },
-      { q: "In which country did the Industrial Revolution begin?", options: ["Britain", "Germany", "USA", "France"], answer: 0, why: "It began in Britain in the mid-1700s." },
-      { q: "In which year did the Soviet Union break up?", options: ["1985", "1989", "1991", "1993"], answer: 2, why: "The USSR was dissolved in December 1991." }
+      { q: "What comes next: 1, 4, 9, 16, 25, ...?", options: ["30", "34", "36", "49"], answer: 2, why: "Square numbers: 6 × 6 = 36." },
+      { q: "What comes next: 2, 3, 5, 7, 11, ...?", options: ["12", "13", "15", "17"], answer: 1, why: "Prime numbers. 13 is next." },
+      { q: "What comes next: 1, 2, 4, 7, 11, ...?", options: ["14", "15", "16", "18"], answer: 2, why: "Add 1, then 2, then 3, then 4, then 5: 11 + 5 = 16." },
+      { q: "What comes next: Z, X, V, T, ...?", options: ["S", "R", "Q", "P"], answer: 1, why: "Go back two letters each time: T, then R." },
+      { q: "What comes next: 100, 50, 25, ...?", options: ["10", "12", "12.5", "15"], answer: 2, why: "Halve each time: 25 ÷ 2 = 12.5." },
+      { q: "What comes next: 1, 8, 27, 64, ...?", options: ["100", "125", "128", "81"], answer: 1, why: "Cube numbers: 5 × 5 × 5 = 125." },
+      { q: "What comes next: AB, DE, GH, ...?", options: ["IJ", "JK", "HI", "KL"], answer: 1, why: "Take two letters, skip one: A B (c) D E (f) G H (i) J K." },
+      { q: "A machine turns 2 into 5, 3 into 10 and 4 into 17. What does it turn 5 into?", options: ["22", "24", "26", "25"], answer: 2, why: "It squares the number and adds 1: 5 × 5 + 1 = 26." },
+      { q: "What comes next: 3, 6, 11, 18, 27, ...?", options: ["36", "38", "40", "37"], answer: 1, why: "The gaps are 3, 5, 7, 9, then 11: 27 + 11 = 38." },
+      { q: "What comes next: 🔴 🔵 🔵 🔴 🔵 🔵 🔴 ...?", options: ["🔴", "🔵", "🟢", "⚪"], answer: 1, why: "The pattern repeats red, blue, blue." },
+      { q: "What comes next: 1, 3, 6, 10, 15, ...?", options: ["20", "21", "22", "25"], answer: 1, why: "Triangle numbers: add 2, 3, 4, 5, then 6." },
+      { q: "What comes next: 2, 4, 12, 48, ...?", options: ["96", "144", "192", "240"], answer: 3, why: "Multiply by 2, 3, 4, then 5: 48 × 5 = 240." },
+      { q: "What comes next: 7, 14, 28, 56, ...?", options: ["84", "98", "112", "70"], answer: 2, why: "Double it each time." },
+      { q: "If A = 1, B = 2 ... Z = 26, then CAT = 3 + 1 + 20 = 24. What is DOG?", options: ["24", "26", "27", "30"], answer: 1, why: "D (4) + O (15) + G (7) = 26." },
+      { q: "What comes next: 1, 1, 2, 6, 24, ...?", options: ["48", "96", "100", "120"], answer: 3, why: "Multiply by 1, 2, 3, 4, then 5: 24 × 5 = 120." }
     ]
   },
-
-  // ---------- Tier 3: Strategist (100+ points) — branching story ----------
   {
-    id: "cyber-career",
-    tier: 3,
+    id: "jungle-treasure",
+    tier: 2,
     type: "story",
-    doOrDie: 0.10,
-    title: "Cyber Security Career Path",
+    title: "Jungle Treasure Hunt",
     category: "Story",
-    emoji: "🛡️",
-    difficulty: "Very hard",
-    description: "Build a career in cyber security. Where you study and what you pick changes the story, and every step gets harder.",
-    scored: 12,
+    emoji: "🗺️",
+    cover: "linear-gradient(135deg,#15803d,#ca8a04)",
+    difficulty: "Hard",
+    description: "A lost temple, a buried treasure and a jungle full of logic traps. Choose your route and think your way through.",
+    scored: 10,
     start: "start",
     nodes: {
-      start: { type: "choice", text: "You've just finished school and you want a career in cyber security. First big decision: where do you study?", options: [
-        { text: "Study in India 🇮🇳", next: "in1" },
-        { text: "Study in Australia 🇦🇺", next: "au1" } ] },
+      start: { type: "choice", text: "🌴 Your map shows two ways to the lost temple. Which route do you take?", options: [
+        { text: "Down the river 🛶", next: "rv1" },
+        { text: "Over the mountain ⛰️", next: "m1" } ] },
+      rv1: { story: "A farmer is stuck at the river with a wolf, a goat and a cabbage. His boat carries him and one thing. Left alone, the wolf eats the goat and the goat eats the cabbage.", q: "What should he take across first?", options: ["The wolf", "The goat", "The cabbage", "Nothing"], answer: 1, why: "The wolf won't eat the cabbage, so the goat goes first.", next: "rv2" },
+      rv2: { story: "To time the tide you have two ropes. Each burns in exactly 60 minutes, but unevenly, so half a rope isn't half the time.", q: "How do you measure 45 minutes?", options: ["Burn one rope and stop at the middle", "Light rope A at both ends and rope B at one end. When A burns out, light B's other end", "Burn both ropes end to end", "You can't"], answer: 1, why: "A burns out in 30 minutes. B has 30 minutes left, and lighting its other end halves that to 15.", next: "rv3" },
+      rv3: { story: "Stepping stones cross the rapids. They're numbered 2, 4, 8, 16. Only the next one in the pattern is safe.", q: "Which stone do you jump to?", options: ["18", "20", "24", "32"], answer: 3, why: "Each number doubles: 16 × 2 = 32.", next: "rv4" },
+      rv4: { story: "The temple fountain needs exactly 4 litres of water. You have a 3-litre jug and a 5-litre jug.", q: "What's the fewest times you need to fill a jug from the river?", options: ["1", "2", "3", "4"], answer: 1, why: "Fill the 5, pour into the 3 to leave 2. Empty the 3, pour the 2 in. Fill the 5 again and top up the 3. That leaves 4.", next: "temple" },
+      m1: { story: "Two guards block two paths. One always lies, one always tells the truth, and you don't know which is which. You get one question.", q: "What do you ask?", options: ["\"Are you the liar?\"", "\"Which path would the other guard say is safe?\" Then take the other one", "\"Is the sky blue?\"", "\"Which path is safe?\""], answer: 1, why: "Both guards will point to the wrong path, so you take the opposite.", next: "m2" },
+      m2: { story: "A rope bridge holds 100 kg. You weigh 70 kg and carry two 20 kg bags.", q: "How many times must you cross the bridge to get you and both bags over?", options: ["1", "2", "3", "4"], answer: 2, why: "Cross with one bag (90 kg), come back, then cross with the other. That's 3 crossings.", next: "m3" },
+      m3: { story: "In a cave, three switches sit outside a closed room with one bulb inside. You can enter the room only once.", q: "How do you find which switch works the bulb?", options: ["Flip all three and guess", "Turn switch 1 on for a few minutes, turn it off, turn switch 2 on, then go in and check the bulb's light and heat", "Turn them on one by one and peek", "It's impossible"], answer: 1, why: "On = switch 2. Off but warm = switch 1. Off and cold = switch 3.", next: "m4" },
+      m4: { story: "Carved on the cave wall: \"I'm an odd number. Take away one letter and I become even.\"", q: "Which number is it?", options: ["Three", "Five", "Seven", "Nine"], answer: 2, why: "SEVEN minus the S is EVEN.", next: "temple" },
+      temple: { type: "choice", text: "🛕 You reach the temple. Two doors. Which do you open?", options: [
+        { text: "The golden door ✨", next: "gd1" },
+        { text: "The stone door 🗿", next: "st1" } ] },
+      gd1: { story: "Three chests: gold, silver and bronze. Only ONE of these signs is true. Gold: \"The treasure is here.\" Silver: \"The treasure is not here.\" Bronze: \"The treasure is not in the gold chest.\"", q: "Where is the treasure?", options: ["Gold", "Silver", "Bronze", "Nowhere"], answer: 1, why: "If it's in silver, only the bronze sign is true. Every other choice makes two signs true.", next: "gd2" },
+      gd2: { story: "You find 9 coins. One is fake and a bit heavier. There's an old balance scale.", q: "What's the fewest weighings that guarantees you find the fake?", options: ["1", "2", "3", "4"], answer: 1, why: "Weigh 3 against 3 to find the heavy group, then 1 against 1 from that group.", next: "gd3" },
+      gd3: { story: "The last door asks: \"The more of me you take, the more of me you leave behind.\"", q: "What am I?", options: ["Time", "Footsteps", "Breath", "Money"], answer: 1, why: "Every step you take leaves a footprint behind.", next: "f1" },
+      st1: { story: "Floor tiles numbered 1 to 9 fill a 3×3 grid. Every row, column and diagonal must add up to 15.", q: "Which tile must go in the centre?", options: ["1", "3", "5", "9"], answer: 2, why: "In a 3×3 magic square that adds to 15, the centre is always 5.", next: "st2" },
+      st2: { story: "A statue speaks: \"My twin and I are both liars.\" Each statue either always lies or always tells the truth.", q: "What do you know?", options: ["Both are liars", "This statue lies and its twin tells the truth", "Both tell the truth", "This statue tells the truth"], answer: 1, why: "A truth-teller couldn't say it. So it's a liar, its words are false, and the twin must be honest.", next: "st3" },
+      st3: { story: "A clock on the wall has numbers 1 to 12.", q: "How many times does the digit 1 appear on its face?", options: ["3", "4", "5", "6"], answer: 2, why: "1, 10, 11 (twice) and 12: five times.", next: "f1" },
+      f1: { story: "The treasure chest! Its lock says: \"I'm a 3-digit number. My digits are all different and add up to 6. I'm the biggest number that fits.\"", q: "What's the code?", options: ["600", "510", "501", "420"], answer: 1, why: "600 repeats a 0. 510 is the biggest with different digits adding to 6.", next: "f2" },
+      f2: { story: "Inside: 10 gold and 10 silver coins, all mixed up, and it's pitch dark.", q: "How many must you grab to be sure two are the same colour?", options: ["2", "3", "10", "11"], answer: 1, why: "With only two colours, any 3 coins must include a matching pair.", next: "f3" },
+      f3: { story: "Your guide grins: \"Walk halfway home, then half of what's left, then half again.\"", q: "What fraction of the journey is still left?", options: ["1/4", "1/6", "1/8", "1/3"], answer: 2, why: "1/2, then 1/4, then 1/8 left.", next: null }
+    }
+  },
 
-      in1: { story: "You're aiming for a top engineering college in India.", q: "Which exam do you need to clear to get into the IITs?", options: ["NEET", "JEE Advanced", "CAT", "GATE"], answer: 1, why: "JEE Main first, then JEE Advanced for IIT admission.", next: "in2" },
-      in2: { story: "First semester. Your security professor starts with the basics.", q: "In security, what does the CIA triad stand for?", options: ["Central Intelligence Agency", "Confidentiality, Integrity, Availability", "Control, Identity, Access", "Cyber, Internet, Antivirus"], answer: 1, why: "Keep data secret, keep it accurate, and keep it reachable.", next: "in3" },
-      in3: { story: "You join the college cyber club and they talk about who handles national incidents.", q: "Which Indian agency responds to cyber security incidents?", options: ["ISRO", "CERT-In", "DRDO", "TRAI"], answer: 1, why: "CERT-In, the Indian Computer Emergency Response Team.", next: "in4" },
-      in4: { story: "Your friend forwards you an SMS: \"Your bank KYC expires today, click here to update.\"", q: "What kind of attack is this?", options: ["Smishing (SMS phishing)", "DDoS", "Ransomware", "SQL injection"], answer: 0, why: "Phishing over SMS is called smishing. Banks don't ask you to click links like that.", next: "spec" },
+  // ---------- Tier 3: Strategist ----------
+  {
+    id: "museum-heist",
+    tier: 3,
+    type: "story",
+    title: "The Midnight Museum Heist",
+    category: "Mystery",
+    emoji: "🕵️",
+    cover: "linear-gradient(135deg,#0f172a,#b45309)",
+    difficulty: "Very hard",
+    description: "A priceless diamond vanished at 2:40 am. Pick your leads, crack the clues and name the thief.",
+    scored: 10,
+    start: "start",
+    nodes: {
+      start: { type: "choice", text: "🔎 3 am. The \"Star of Mumbai\" diamond is gone. Four suspects: Raj the night guard, Tom the cleaner, Mr. Volkov the visiting collector, and Ms. Fern the curator. Where do you start?", options: [
+        { text: "Examine the crime scene 🔦", next: "s1" },
+        { text: "Interview Raj, the night guard 🗣️", next: "g1" } ] },
 
-      au1: { story: "You're applying to universities in Australia.", q: "Which English test do most Australian universities accept?", options: ["SAT", "IELTS", "GRE", "JEE"], answer: 1, why: "IELTS is the most widely accepted. Others like PTE and TOEFL also work.", next: "au2" },
-      au2: { story: "You've got an offer. Time to sort out your visa.", q: "Which visa do international students in Australia usually need?", options: ["Subclass 500 Student visa", "Working Holiday visa", "Tourist visa", "Subclass 189 Skilled visa"], answer: 0, why: "The Subclass 500 Student visa covers full-time study.", next: "au3" },
-      au3: { story: "Week one. Your lecturer runs a quick password test.", q: "Which of these is the strongest password?", options: ["password123", "Sydney2024", "T7#qL!9vR2&m", "qwertyuiop"], answer: 2, why: "Long, random and mixed characters. The others are in every hacker's word list.", next: "au4" },
-      au4: { story: "Your tutor mentions the agency that publishes Australia's security advice.", q: "What is Australia's national cyber security agency called?", options: ["ASIO", "Australian Cyber Security Centre (ACSC)", "CSIRO", "ACMA"], answer: 1, why: "The ACSC, part of the Australian Signals Directorate.", next: "spec" },
+      s1: { story: "The glass case isn't smashed. It was opened cleanly and locked again.", q: "What does that tell you?", options: ["The thief had a key", "The diamond was never there", "A ghost did it", "The glass melted"], answer: 0, why: "No damage means someone opened it the normal way, with a key.", next: "s2" },
+      s2: { story: "The alarm clock wired to the case stopped at 2:40. Raj says he does a round every 30 minutes, starting at midnight.", q: "When was Raj's last round before the theft?", options: ["2:00", "2:15", "2:30", "2:45"], answer: 2, why: "Midnight, 12:30, 1:00 ... 2:00, 2:30. The next would be 3:00.", next: "s3" },
+      s3: { story: "Under the case you find a torn note: \"Meet at the E_ST door\".", q: "Which letter completes the compass direction?", options: ["A", "O", "U", "I"], answer: 0, why: "EAST. And the east door only opens with a staff badge.", next: "s4" },
+      s4: { story: "The east door badge log: Raj at 1:00 and 2:00. Ms. Fern at 2:35. Tom left at 11 pm.", q: "Whose badge was used closest to the theft at 2:40?", options: ["Raj's", "Tom's", "Ms. Fern's", "Nobody's"], answer: 2, why: "Ms. Fern's badge, five minutes before the theft.", next: "lead" },
 
-      spec: { type: "choice", text: "Second year. Time to specialise. Which path do you take?", options: [
-        { text: "Ethical hacking: break in before the bad guys do 🕵️", next: "eh1" },
-        { text: "Cloud security: defend the systems everyone runs on ☁️", next: "cl1" } ] },
+      g1: { story: "Raj says: \"From 2:30 to 3:00 I was at the front desk.\" The desk camera shows him there the whole time.", q: "Could Raj have opened the case at 2:40?", options: ["Yes", "No", "Only if he ran", "Not enough info"], answer: 1, why: "The camera puts him at the desk. He has an alibi.", next: "g2" },
+      g2: { story: "Tom the cleaner went home at 11 pm. Mr. Volkov left at 10 pm. The gate log shows neither came back.", q: "Who can you rule out?", options: ["Tom and Mr. Volkov", "Only Tom", "Only Mr. Volkov", "Nobody"], answer: 0, why: "Both left hours before 2:40 and never returned.", next: "g3" },
+      g3: { story: "Raj says only two people have a key to the display case: himself and the curator.", q: "Raj is cleared. Who's left with a key?", options: ["Tom", "Mr. Volkov", "Ms. Fern", "Nobody"], answer: 2, why: "That leaves the curator, Ms. Fern.", next: "g4" },
+      g4: { story: "Ms. Fern says she was home all night. But her phone joined the museum Wi-Fi at 2:38.", q: "What does that do to her story?", options: ["Breaks it", "Proves it", "Nothing", "Makes it stronger"], answer: 0, why: "Her phone was in the building two minutes before the theft.", next: "lead" },
 
-      eh1: { story: "A local company asks you to test their website.", q: "What must you have before you start testing?", options: ["A fast laptop", "Written permission from the owner", "A VPN", "Nothing, it's ethical"], answer: 1, why: "Without written authorisation it's not ethical hacking. It's a crime.", next: "eh2" },
-      eh2: { story: "You start by mapping their network.", q: "Which tool is widely used to scan for open ports?", options: ["Photoshop", "Nmap", "Excel", "Zoom"], answer: 1, why: "Nmap is the standard network scanner.", next: "eh3" },
-      eh3: { story: "On the login page you type  ' OR '1'='1  and you're in without a password.", q: "What vulnerability did you just find?", options: ["Cross-site scripting", "SQL injection", "Brute force", "Phishing"], answer: 1, why: "Your input changed the database query. That's SQL injection.", next: "eh4" },
-      eh4: { story: "Your report impresses them. Your mentor suggests a certification.", q: "Which certification is known for its hands-on 24-hour hacking exam?", options: ["OSCP", "MBA", "CCNA", "PMP"], answer: 0, why: "OSCP (Offensive Security Certified Professional) is famous for its practical exam.", next: "f1" },
+      lead: { type: "choice", text: "Ms. Fern is looking nervous. Which lead do you follow next?", options: [
+        { text: "Search her office 🗄️", next: "o1" },
+        { text: "Follow the getaway trail ❄️", next: "r1" } ] },
 
-      cl1: { story: "Your internship team hosts everything in the cloud.", q: "In the shared responsibility model, who secures the physical data centres?", options: ["You, the customer", "The cloud provider", "Nobody", "The government"], answer: 1, why: "The provider secures the hardware and buildings. You secure what you put on it.", next: "cl2" },
-      cl2: { story: "You find a storage bucket set to public. It holds customer records.", q: "What's the right move?", options: ["Leave it, nobody knows the link", "Make it private and restrict access", "Delete the bucket", "Post about it online"], answer: 1, why: "Lock it down first, then report it so the team can check if data leaked.", next: "cl3" },
-      cl3: { story: "Your manager wants every admin account better protected.", q: "What does MFA stand for?", options: ["Multi-factor authentication", "Main firewall access", "Managed file archive", "Multiple failed attempts"], answer: 0, why: "MFA asks for something you know plus something you have, like a phone code.", next: "cl4" },
-      cl4: { story: "A new hire asks for admin access to everything, just in case.", q: "Which security principle says no?", options: ["Defence in depth", "Least privilege", "Zero day", "Open access"], answer: 1, why: "Give people only the access their job needs.", next: "f1" },
+      o1: { story: "In her desk drawer: a plane ticket to Zurich, leaving at 7 am.", q: "Zurich is in which country?", options: ["Austria", "Germany", "Switzerland", "Sweden"], answer: 2, why: "Zurich is Switzerland's biggest city.", next: "o2" },
+      o2: { story: "Her safe has a 4-digit lock. A sticky note says: \"Code = the year the Titanic sank.\"", q: "What's the code?", options: ["1905", "1912", "1918", "1921"], answer: 1, why: "The Titanic sank in April 1912. The safe clicks open.", next: "o3" },
+      o3: { story: "Inside: an empty velvet box and a receipt for a \"diamond-cut glass replica\".", q: "Why would a thief buy a fake copy?", options: ["As a souvenir", "To swap it so nobody notices at first", "To sell to tourists", "For a school project"], answer: 1, why: "A swap buys time to get away before anyone checks.", next: "f1" },
 
-      f1: { story: "Graduation! You're in a job interview. The questions get tougher.", q: "What does a firewall mainly do?", options: ["Speeds up the internet", "Filters network traffic using rules", "Removes viruses from files", "Backs up data"], answer: 1, why: "It allows or blocks traffic based on rules.", next: "f2" },
-      f2: { story: "The interviewer nods and goes deeper.", q: "What is ransomware?", options: ["Free antivirus", "Malware that locks your files and demands payment", "A type of firewall", "A password manager"], answer: 1, why: "It encrypts your data and demands money for the key.", next: "f3" },
-      f3: { story: "A quick technical one.", q: "Which port does HTTPS use by default?", options: ["21", "80", "443", "8080"], answer: 2, why: "HTTP uses 80. HTTPS uses 443.", next: "f4" },
-      f4: { story: "Final question. \"A user's screen shows a Bitcoin ransom note and their files have strange new extensions. What do you do first?\"", q: "Your first move?", options: ["Pay the ransom quickly", "Disconnect the machine from the network", "Restart the computer", "Email everyone in the company"], answer: 1, why: "Isolate it so the ransomware can't spread, then follow the incident plan.", next: null }
+      r1: { story: "Footprints in the snow lead out of the east door and head north to tyre tracks.", q: "If you're facing north, which way is east?", options: ["Behind you", "To your left", "To your right", "In front"], answer: 2, why: "Facing north, east is on your right.", next: "r2" },
+      r2: { story: "A taxi driver remembers picking up a woman at 2:50. She paid by card.", q: "What's the fastest way to find out who she was?", options: ["Check the card payment", "Read her horoscope", "Guess", "Wait for a confession"], answer: 0, why: "The card payment shows the name on the card: Ms. Fern.", next: "r3" },
+      r3: { story: "The taxi took her 25 km at an average of 50 km/h, to a jeweller's back door.", q: "How long was the ride?", options: ["15 minutes", "25 minutes", "30 minutes", "50 minutes"], answer: 2, why: "25 ÷ 50 = half an hour.", next: "f1" },
+
+      f1: { story: "Everyone gathers in the main hall. You lay it out: the case was opened with a key, only Raj and Ms. Fern have keys, Raj was on camera, her badge opened the east door at 2:35 and her phone was on the museum Wi-Fi at 2:38.", q: "Who stole the diamond?", options: ["Raj the guard", "Tom the cleaner", "Mr. Volkov", "Ms. Fern the curator"], answer: 3, why: "She had a key, she was inside at 2:40, and she lied about being home.", next: "f2" },
+      f2: { story: "Ms. Fern snaps: \"I was at home. I have an alibi!\"", q: "What is an alibi?", options: ["A fake diamond", "Proof you were somewhere else when a crime happened", "A type of lawyer", "A confession"], answer: 1, why: "And hers has just fallen apart.", next: "f3" },
+      f3: { story: "The inspector smiles. \"Every case needs three things: means, motive and ...\"", q: "Finish the detective's rule.", options: ["Money", "Opportunity", "Evidence", "Luck"], answer: 1, why: "Means, motive and opportunity. Case closed! 🕵️", next: null }
     }
   },
 
   {
-    id: "time-traveller",
+    id: "space-lockdown",
     tier: 3,
     type: "story",
-    doOrDie: 0.10,
-    title: "Time Traveller",
+    title: "Space Station Lockdown",
     category: "Story",
-    emoji: "⏳",
+    emoji: "🛰️",
+    cover: "linear-gradient(135deg,#1e1b4b,#0891b2)",
     difficulty: "Very hard",
-    description: "Your time machine is broken and jumps through history. You choose where it lands, and every answer gets you closer to home.",
-    scored: 12,
+    description: "The station is in lockdown and oxygen is dropping. Solve your way to the escape hatch before it's too late.",
+    scored: 10,
     start: "start",
     nodes: {
-      start: { type: "choice", text: "Your time machine sparks and the dial spins backwards. It can only hold one destination. Where do you go first?", options: [
-        { text: "Ancient Egypt 🏺", next: "eg1" },
-        { text: "Ancient Rome 🏛️", next: "ro1" } ] },
-
-      eg1: { story: "You land beside the Nile. Crowds bow as a king passes.", q: "What were the kings of ancient Egypt called?", options: ["Emperors", "Pharaohs", "Sultans", "Caesars"], answer: 1, why: "Egyptian rulers were pharaohs.", next: "eg2" },
-      eg2: { story: "A scribe is carving picture symbols into stone.", q: "What is this writing called?", options: ["Cuneiform", "Hieroglyphs", "Sanskrit", "Runes"], answer: 1, why: "Hieroglyphs mixed pictures and sound signs.", next: "eg3" },
-      eg3: { story: "You wonder how anyone in the future reads this.", q: "Which stone helped scholars crack hieroglyphs in the 1820s?", options: ["The Rosetta Stone", "The Blarney Stone", "The Moonstone", "Stonehenge"], answer: 0, why: "It had the same text in hieroglyphs, Demotic and Greek.", next: "eg4" },
-      eg4: { story: "A guide shows you the Valley of the Kings.", q: "Whose almost untouched tomb was found here in 1922?", options: ["Ramesses II", "Cleopatra", "Tutankhamun", "Khufu"], answer: 2, why: "Howard Carter found Tutankhamun's tomb full of treasure.", next: "jump" },
-
-      ro1: { story: "You land in a noisy city full of marble and togas.", q: "What's the huge arena where gladiators fight?", options: ["The Parthenon", "The Colosseum", "The Pantheon", "The Forum"], answer: 1, why: "The Colosseum held around 50,000 people.", next: "ro2" },
-      ro2: { story: "You try to ask for directions.", q: "Which language do the Romans speak?", options: ["Greek", "Italian", "Latin", "Etruscan"], answer: 2, why: "Latin, which later grew into Italian, Spanish, French and more.", next: "ro3" },
-      ro3: { story: "A merchant tells you to avoid a certain seaside town in 79 CE.", q: "Which volcano buried Pompeii?", options: ["Etna", "Vesuvius", "Stromboli", "Olympus"], answer: 1, why: "Mount Vesuvius erupted in 79 CE.", next: "ro4" },
-      ro4: { story: "Everyone's talking about the new ruler.", q: "Who was the first Roman emperor?", options: ["Julius Caesar", "Nero", "Augustus", "Constantine"], answer: 2, why: "Augustus became emperor in 27 BCE. Julius Caesar never held that title.", next: "jump" },
-
-      jump: { type: "choice", text: "The machine lurches forward 1,500 years. You get one more pick before it jumps again.", options: [
-        { text: "The Mughal court in India 🕌", next: "mu1" },
-        { text: "Ming dynasty China 🏯", next: "mi1" } ] },
-
-      mu1: { story: "Courtiers talk about the battle that started it all at Panipat in 1526.", q: "Who founded the Mughal Empire?", options: ["Akbar", "Babur", "Humayun", "Aurangzeb"], answer: 1, why: "Babur won the First Battle of Panipat and founded the empire.", next: "mu2" },
-      mu2: { story: "His grandson is famous for bringing different faiths together at court.", q: "Which emperor was known for religious tolerance?", options: ["Akbar", "Aurangzeb", "Jahangir", "Babur"], answer: 0, why: "Akbar invited scholars of many religions to debate at his court.", next: "mu3" },
-      mu3: { story: "You're invited to the great red sandstone fort in the capital.", q: "The Red Fort stands in which city?", options: ["Agra", "Delhi", "Lahore", "Jaipur"], answer: 1, why: "Shah Jahan built the Red Fort in Delhi.", next: "mu4" },
-      mu4: { story: "Before you leave, you visit a white marble tomb.", q: "In which city is the Taj Mahal?", options: ["Delhi", "Agra", "Lucknow", "Hyderabad"], answer: 1, why: "It's in Agra, on the Yamuna river.", next: "fu1" },
-
-      mi1: { story: "You arrive at a vast walled palace city.", q: "In which city is the Forbidden City?", options: ["Shanghai", "Nanjing", "Beijing", "Xi'an"], answer: 2, why: "The Ming built it in Beijing in the early 1400s.", next: "mi2" },
-      mi2: { story: "Sailors talk about giant treasure ships that reached Africa.", q: "Which admiral led these voyages?", options: ["Zheng He", "Kublai Khan", "Sun Tzu", "Confucius"], answer: 0, why: "Zheng He led seven voyages between 1405 and 1433.", next: "mi3" },
-      mi3: { story: "A trader offers you something the Ming were famous for.", q: "What is it?", options: ["Silk carpets", "Blue-and-white porcelain", "Gold coins", "Glass mirrors"], answer: 1, why: "Ming blue-and-white porcelain was traded around the world.", next: "mi4" },
-      mi4: { story: "You hear the dynasty won't last forever.", q: "Which dynasty replaced the Ming in 1644?", options: ["Han", "Song", "Qing", "Tang"], answer: 2, why: "The Manchu Qing dynasty took over in 1644.", next: "fu1" },
-
-      fu1: { story: "The machine finally heads for the future. It stops in July 1969, and everyone's glued to the TV.", q: "Where has Apollo 11 just landed?", options: ["Mars", "The Moon", "Venus", "The space station"], answer: 1, why: "Armstrong and Aldrin landed on the Moon on 20 July 1969.", next: "fu2" },
-      fu2: { story: "Another jump. A lab in 1928, where a scientist is staring at mouldy dishes.", q: "What has Alexander Fleming just discovered?", options: ["Insulin", "Penicillin", "Vaccines", "X-rays"], answer: 1, why: "Mould killing bacteria led to penicillin, the first antibiotic.", next: "fu3" },
-      fu3: { story: "1543. A book claims something shocking about the sky.", q: "Who argued that the Earth goes around the Sun?", options: ["Ptolemy", "Copernicus", "Aristotle", "Newton"], answer: 1, why: "Nicolaus Copernicus published his Sun-centred model in 1543.", next: "fu4" },
-      fu4: { story: "One last jump: 1989, a lab in Switzerland. Get this right and you're home.", q: "What is Tim Berners-Lee inventing?", options: ["The smartphone", "Email", "The World Wide Web", "Bluetooth"], answer: 2, why: "He proposed the Web at CERN in 1989.", next: null }
+      start: { type: "choice", text: "🚨 RED ALERT. The space station has locked itself down. Where do you head first?", options: [
+        { text: "The reactor room ⚛️", next: "re1" },
+        { text: "The escape pod bay 🚀", next: "pb1" } ] },
+      re1: { story: "Oxygen is at 50% and drops 2% every 10 minutes. The alarm goes off at 40%.", q: "How long until the alarm?", options: ["20 minutes", "40 minutes", "50 minutes", "100 minutes"], answer: 2, why: "50% to 40% is a 10% drop. At 2% per 10 minutes that takes 50 minutes.", next: "re2" },
+      re2: { story: "Three coolant valves. Valve A is open only if B is closed. B is open. Valve C is open only if A is open.", q: "Which valves are open?", options: ["Only B", "A and B", "B and C", "All three"], answer: 0, why: "B is open, so A is closed, so C is closed too.", next: "re3" },
+      re3: { story: "The power readout shows 3, 6, 12, 24 kW, and you need the next value to restart it.", q: "What's the next value?", options: ["30", "36", "48", "60"], answer: 2, why: "It doubles each time: 24 × 2 = 48.", next: "re4" },
+      re4: { story: "The reactor code is the smallest number that 2, 3, 4, 5 and 6 all divide into exactly.", q: "What's the reactor code?", options: ["30", "60", "120", "720"], answer: 1, why: "60 is the lowest common multiple of 2, 3, 4, 5 and 6.", next: "mid" },
+      pb1: { story: "The pod needs three locks released in the right order. Red comes before Blue. Green is last. Blue isn't first.", q: "What's the order?", options: ["Blue, Red, Green", "Red, Blue, Green", "Red, Green, Blue", "Green, Red, Blue"], answer: 1, why: "Green is last and Blue isn't first, so Red, Blue, Green.", next: "pb2" },
+      pb2: { story: "The pod's fuel tank holds 60 litres when full. The gauge reads 3/4.", q: "How much fuel is in it?", options: ["40 L", "45 L", "48 L", "50 L"], answer: 1, why: "3/4 of 60 is 45.", next: "pb3" },
+      pb3: { story: "A glitching robot crewmate announces: \"Everything I say is a lie.\"", q: "What is that kind of statement called?", options: ["A fact", "A paradox", "An opinion", "A question"], answer: 1, why: "If it's true it's false, and if it's false it's true. That's a paradox.", next: "pb4" },
+      pb4: { story: "Earth is 400 km below. The pod drops at 8 km per minute.", q: "How long until you reach Earth?", options: ["40 minutes", "50 minutes", "60 minutes", "80 minutes"], answer: 1, why: "400 ÷ 8 = 50.", next: "mid" },
+      mid: { type: "choice", text: "The pod won't launch until the main computer is fixed. How do you fix it?", options: [
+        { text: "Hack the station AI 🤖", next: "ai1" },
+        { text: "Go out on a spacewalk 👩‍🚀", next: "sw1" } ] },
+      ai1: { story: "The AI only answers in binary. It says: 101.", q: "What number is that?", options: ["3", "5", "101", "7"], answer: 1, why: "4 + 0 + 1 = 5.", next: "ai2" },
+      ai2: { story: "The AI tests you: \"All robots are machines. Some machines are broken.\"", q: "Must some robots be broken?", options: ["Yes", "No, not necessarily", "All robots are broken", "No robots are machines"], answer: 1, why: "The broken machines might not be robots at all.", next: "ai3" },
+      ai3: { story: "Password hint on the screen: \"Take the 1st, 3rd, 5th and 7th letters of MOONBASE.\"", q: "What's the password?", options: ["MOBS", "ONAE", "MONB", "OOBA"], answer: 0, why: "M-o-O-n-B-a-S-e: M, O, B, S.", next: "fn1" },
+      sw1: { story: "Your safety tether is 30 m long. The broken panel is 18 m across and 24 m up from you.", q: "Can you reach it in a straight line?", options: ["Yes, it's exactly 30 m away", "No, it's 42 m away", "No, it's 36 m away", "Yes, it's only 20 m away"], answer: 0, why: "18² + 24² = 900, and the square root of 900 is 30.", next: "sw2" },
+      sw2: { story: "Your suit uses 1 unit of oxygen a minute and has 25 left. It's 6 minutes each way and the repair takes 15.", q: "Do you have enough oxygen?", options: ["Yes, with 4 to spare", "Exactly enough", "No, you're 2 units short", "No, you're 10 short"], answer: 2, why: "6 + 15 + 6 = 27 minutes, but you only have 25.", next: "sw3" },
+      sw3: { story: "You top up from a spare tank and fix the panel. Then you drop your wrench.", q: "What happens to it?", options: ["It floats along with you", "It drops straight to Earth", "It explodes", "It flies back to the station"], answer: 0, why: "It's orbiting at the same speed as you, so it just drifts beside you.", next: "fn1" },
+      fn1: { story: "The escape hatch has a 4-digit code. Each digit is one more than the one before, and they add up to 14.", q: "What's the code?", options: ["1234", "2345", "3456", "1357"], answer: 1, why: "2 + 3 + 4 + 5 = 14.", next: "fn2" },
+      fn2: { story: "Someone sabotaged the station. Ana says: \"Ben did it.\" Ben says: \"Ana is lying.\" Cy says: \"I didn't do it.\" Only one of them is telling the truth.", q: "Who did it?", options: ["Ana", "Ben", "Cy", "Nobody"], answer: 2, why: "Ana and Ben contradict each other, so one of them is the truth-teller. That means Cy is lying, so Cy did it.", next: "fn3" },
+      fn3: { story: "Final countdown on the hatch: 10, 8, 5, 1, ...", q: "What number comes next?", options: ["0", "−3", "−4", "−5"], answer: 2, why: "Subtract 2, then 3, then 4, then 5: 1 − 5 = −4. The hatch opens. You're safe! 🚀", next: null }
     }
   },
 
-  // ---------- Tier 4: Mastermind (200+ points) ----------
+  // ---------- Tier 4: Mastermind ----------
   {
     id: "science-tech-expert",
+    cover: "linear-gradient(135deg,#1d4ed8,#06b6d4)",
     tier: 4,
-    doOrDie: 0.10,
     title: "Science & Tech Mastermind",
     category: "Science",
     emoji: "🚀",
     difficulty: "Very hard",
-    description: "20 questions on physics, chemistry, biology and computing. Score under half and you lose 10% of your points.",
+    description: "20 questions on physics, chemistry, biology and computing.",
     questions: [
       { q: "What does HTTP stand for?", options: ["HyperText Transfer Protocol", "High Tech Transfer Process", "HyperText Tool Program", "Home Terminal Transfer Protocol"], answer: 0, why: "It's the protocol web pages travel over." },
       { q: "What is binary 1010 in decimal?", options: ["8", "10", "12", "1010"], answer: 1, why: "8 + 0 + 2 + 0 = 10." },
@@ -346,20 +355,130 @@ window.QUIZZES = [
     ]
   },
 
-  // ---------- Tier 5: Elite (400+ points) ----------
+  // ---------- Tier 5: Elite ----------
   {
     id: "elite-gauntlet",
+    cover: "linear-gradient(135deg,#b91c1c,#f59e0b)",
     tier: 5,
-    doOrDie: 0.20,
     type: "gauntlet",
     title: "The Elite Gauntlet",
     category: "Mixed",
     emoji: "🏆",
-    difficulty: "Do or die",
-    description: "30 random questions from every hard quiz. Score under half and you lose 20% of your points.",
+    difficulty: "Very hard",
+    description: "30 random questions from every hard quiz.",
     count: 30,
-    from: ["hard-teasers", "expert-logic", "history-deep", "science-tech-expert"],
+    from: ["hard-teasers", "expert-logic", "pattern-master", "science-tech-expert"],
     questions: []
+  },
+  // ---------- Level 1 arcade games ----------
+  {
+    id: "beat-the-clock",
+    type: "speed",
+    title: "Beat the Clock",
+    category: "Speed",
+    emoji: "⏱️",
+    cover: "linear-gradient(135deg,#f97316,#facc15)",
+    difficulty: "Easy",
+    description: "60 seconds of quick-fire maths. Answer as many as you can before time runs out.",
+    seconds: 60,
+    count: 30
+  },
+  {
+    id: "true-or-false",
+    type: "truefalse",
+    title: "True or False?",
+    category: "Facts",
+    emoji: "🤔",
+    cover: "linear-gradient(135deg,#06b6d4,#3b82f6)",
+    difficulty: "Easy",
+    description: "15 weird facts and famous myths. Can you tell which ones are real?",
+    questions: [
+      { q: "Lightning never strikes the same place twice.", options: ["True", "False"], answer: 1, why: "It does, often. Tall buildings like the Empire State Building get hit many times a year." },
+      { q: "Octopuses have three hearts.", options: ["True", "False"], answer: 0, why: "Two pump blood through the gills and one pumps it round the body." },
+      { q: "You can see the Great Wall of China from the Moon with your bare eyes.", options: ["True", "False"], answer: 1, why: "It's far too narrow. Astronauts say you can't." },
+      { q: "Bananas are berries, but strawberries aren't.", options: ["True", "False"], answer: 0, why: "Botanically, a banana counts as a berry and a strawberry doesn't." },
+      { q: "Goldfish only remember things for 3 seconds.", options: ["True", "False"], answer: 1, why: "Goldfish can remember things for months and can even be trained." },
+      { q: "Honey stored properly basically never goes off.", options: ["True", "False"], answer: 0, why: "Edible honey has been found in ancient Egyptian tombs." },
+      { q: "Humans only use 10% of their brains.", options: ["True", "False"], answer: 1, why: "Brain scans show we use pretty much all of it, just not all at once." },
+      { q: "A day on Venus is longer than a year on Venus.", options: ["True", "False"], answer: 0, why: "Venus takes 243 Earth days to spin once, but only 225 to orbit the Sun." },
+      { q: "Bats are blind.", options: ["True", "False"], answer: 1, why: "Bats can see. Many also use echolocation to hunt in the dark." },
+      { q: "Sound travels faster in water than in air.", options: ["True", "False"], answer: 0, why: "Roughly four times faster, because water is denser." },
+      { q: "Mount Everest is the tallest mountain measured from base to peak.", options: ["True", "False"], answer: 1, why: "Mauna Kea in Hawaii is taller from its base on the sea floor. Everest is highest above sea level." },
+      { q: "The Eiffel Tower gets a little taller in summer.", options: ["True", "False"], answer: 0, why: "The iron expands in the heat, by up to about 15 cm." },
+      { q: "Sharks are mammals.", options: ["True", "False"], answer: 1, why: "Sharks are fish. Whales and dolphins are the mammals." },
+      { q: "Your hair and nails keep growing after you die.", options: ["True", "False"], answer: 1, why: "The skin dries and pulls back, which only makes them look longer." },
+      { q: "A sloth can hold its breath longer than a dolphin.", options: ["True", "False"], answer: 0, why: "Sloths can slow their heart and hold their breath for up to about 40 minutes." }
+    ]
+  },
+  {
+    id: "odd-one-out",
+    type: "oddone",
+    title: "Odd One Out",
+    category: "Visual",
+    emoji: "🔍",
+    cover: "linear-gradient(135deg,#22c55e,#14b8a6)",
+    difficulty: "Easy",
+    description: "Four pictures, one doesn't belong. Spot it fast.",
+    questions: [
+      { q: "Which one doesn't belong?", options: ["🍎", "🍌", "🍇", "🥕"], answer: 3, why: "The carrot is a vegetable. The rest are fruit." },
+      { q: "Which one doesn't belong?", options: ["🐶", "🐱", "🐟", "🐰"], answer: 2, why: "The fish lives in water and isn't a mammal." },
+      { q: "Which one doesn't belong?", options: ["🚗", "🚌", "✈️", "🚲"], answer: 2, why: "The plane flies. The others travel on roads." },
+      { q: "Which one doesn't belong?", options: ["⚽", "🏀", "🎾", "♟️"], answer: 3, why: "Chess isn't played with a ball." },
+      { q: "Which one doesn't belong?", options: ["🌞", "🌙", "⭐", "🌳"], answer: 3, why: "The tree is on the ground. The rest are in the sky." },
+      { q: "Which one doesn't belong?", options: ["🐧", "🦅", "🦜", "🦉"], answer: 0, why: "Penguins can't fly." },
+      { q: "Which one doesn't belong?", options: ["🎸", "🎹", "🥁", "📷"], answer: 3, why: "A camera isn't a musical instrument." },
+      { q: "Which one doesn't belong?", options: ["🍕", "🍔", "🌭", "🧊"], answer: 3, why: "Ice isn't a meal." },
+      { q: "Which one doesn't belong?", options: ["🐍", "🦎", "🐢", "🐸"], answer: 3, why: "Frogs are amphibians. Snakes, lizards and turtles are reptiles." },
+      { q: "Which one doesn't belong?", options: ["🌹", "🌻", "🌷", "🍄"], answer: 3, why: "A mushroom is a fungus, not a flower." }
+    ]
+  },
+  {
+    id: "memory-match",
+    type: "memory",
+    title: "Memory Match",
+    category: "Memory",
+    emoji: "🃏",
+    cover: "linear-gradient(135deg,#ec4899,#8b5cf6)",
+    difficulty: "Easy",
+    description: "Flip the cards and find all 8 pairs in as few moves as you can.",
+    pairs: ["🦄", "🍩", "🚀", "🐙", "🌈", "🎲", "🦖", "🍉", "👾", "🐝", "🎈", "🍔", "🦊", "🌵", "⚡", "🎧"]
+  },
+  {
+    id: "haunted-house",
+    type: "story",
+    title: "Escape the Haunted House",
+    category: "Story",
+    emoji: "👻",
+    cover: "linear-gradient(135deg,#334155,#7c3aed)",
+    difficulty: "Easy",
+    description: "You're locked in a spooky house. Pick your route and answer the ghosts' riddles to get out.",
+    scored: 10,
+    start: "start",
+    nodes: {
+      start: { type: "choice", text: "The front door slams shut behind you. 👻 Candles flicker. Where do you go?", options: [
+        { text: "Up to the dusty library 📚", next: "lib1" },
+        { text: "Down to the creepy kitchen 🍳", next: "k1" } ] },
+      lib1: { story: "A book on the shelf starts glowing.", q: "Which planet is called the Red Planet?", options: ["Venus", "Mars", "Jupiter", "Saturn"], answer: 1, why: "Rusty iron in its soil makes Mars look red.", next: "lib2" },
+      lib2: { story: "A ghost librarian floats over and taps a picture of a honeycomb.", q: "How many sides does a hexagon have?", options: ["5", "6", "7", "8"], answer: 1, why: "Hex means six.", next: "lib3" },
+      lib3: { story: "A hidden door has a number lock.", q: "What comes next: 5, 10, 15, 20, ...?", options: ["22", "25", "30", "40"], answer: 1, why: "Add 5 each time.", next: "lib4" },
+      lib4: { story: "The librarian won't let you pass with bad spelling.", q: "Which word is spelled correctly?", options: ["Recieve", "Receive", "Receeve", "Riceive"], answer: 1, why: "I before E, except after C: receive.", next: "mid" },
+      k1: { story: "The fridge door creaks open and a voice asks a question.", q: "Which of these is actually a fruit?", options: ["Potato", "Tomato", "Carrot", "Onion"], answer: 1, why: "Tomatoes grow from flowers and hold seeds, so they're fruit.", next: "k2" },
+      k2: { story: "A ghostly chef points at an ice tray.", q: "At what temperature does water freeze?", options: ["0°C", "10°C", "32°C", "100°C"], answer: 0, why: "0°C, which is 32°F.", next: "k3" },
+      k3: { story: "The recipe book whispers a riddle.", q: "What has to be broken before you can use it?", options: ["A promise", "An egg", "A window", "A record"], answer: 1, why: "Crack the egg first!", next: "k4" },
+      k4: { story: "The oven timer is stuck.", q: "How many minutes are in 2 hours?", options: ["60", "100", "120", "200"], answer: 2, why: "2 × 60 = 120.", next: "mid" },
+      mid: { type: "choice", text: "You hear chains rattling behind you! Two ways out:", options: [
+        { text: "Climb to the attic window 🪟", next: "a1" },
+        { text: "Crawl through the garden tunnel 🕳️", next: "t1" } ] },
+      a1: { story: "A bat is hanging by the window.", q: "Which is the only mammal that can truly fly?", options: ["Flying squirrel", "Bat", "Owl", "Flying fish"], answer: 1, why: "Flying squirrels only glide. Bats really fly.", next: "a2" },
+      a2: { story: "The window lock has a keypad.", q: "What is 12 × 3?", options: ["32", "36", "38", "42"], answer: 1, why: "12 × 3 = 36.", next: "a3" },
+      a3: { story: "Moonlight shows seven stars shaped like a big ladle.", q: "What's that star pattern usually called?", options: ["The Big Dipper", "The Milky Way", "Orion's Belt", "The Southern Cross"], answer: 0, why: "The Big Dipper, also called the Plough.", next: "f1" },
+      t1: { story: "Worms wriggle past a sleeping spider.", q: "How many legs does a spider have?", options: ["6", "8", "10", "12"], answer: 1, why: "Spiders have 8. Insects have 6.", next: "t2" },
+      t2: { story: "A map on the tunnel wall shows the oceans.", q: "Which is the biggest ocean?", options: ["Atlantic", "Indian", "Pacific", "Arctic"], answer: 2, why: "The Pacific is the largest by far.", next: "t3" },
+      t3: { story: "You reach a fork. A sign says the way out faces sunrise.", q: "In which direction does the sun rise?", options: ["North", "South", "East", "West"], answer: 2, why: "The sun rises in the east.", next: "f1" },
+      f1: { story: "You're outside! But the gate ghost blocks the path.", q: "What has hands but can't clap?", options: ["A clock", "A tree", "A statue", "A glove"], answer: 0, why: "A clock has hands, no clapping.", next: "f2" },
+      f2: { story: "The ghost giggles and asks another.", q: "What gets bigger the more you take away from it?", options: ["A cake", "A hole", "A shadow", "A debt"], answer: 1, why: "Dig more out and the hole grows.", next: "f3" },
+      f3: { story: "Last lock on the gate. 🔐", q: "What comes next: Monday, Wednesday, Friday, ...?", options: ["Saturday", "Sunday", "Tuesday", "Thursday"], answer: 1, why: "Skip a day each time.", next: null }
+    }
   }
 ];
 
