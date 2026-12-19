@@ -135,3 +135,46 @@ th { color: var(--muted); font-size: .85rem; text-transform: uppercase; letter-s
   .question-card h2 { font-size: 1.15rem; }
   .nav-links { gap: 12px; font-size: .95rem; }
 }
+
+/* Points, ranks and levels */
+#rank-bar { width: 100%; display: flex; justify-content: flex-end; }
+@media (min-width: 900px) { #rank-bar { width: auto; } }
+.rank-pill { display: flex; align-items: center; gap: 10px; background: var(--card); border: 1px solid #3a3080; border-radius: 999px; padding: 6px 14px; color: var(--text); font-size: .88rem; font-weight: 600; }
+.rank-pill:hover { text-decoration: none; border-color: var(--accent2); }
+.rank-pts { color: var(--accent); }
+.rank-track { width: 80px; height: 8px; background: var(--bg2); border-radius: 999px; overflow: hidden; display: inline-block; }
+.rank-fill { display: block; height: 100%; background: linear-gradient(90deg, var(--accent2), var(--accent)); }
+.rank-next { color: var(--muted); font-weight: 500; }
+.tier { margin-top: 10px; }
+.tier-sub { color: var(--muted); margin: -6px 0 16px; }
+.tier-locked .section-title h2 { color: var(--muted); }
+.card.locked { opacity: .55; cursor: not-allowed; }
+.card.locked:hover { transform: none; background: var(--card); }
+.lock-msg { font-size: .85rem; color: var(--accent); font-weight: 600; }
+.earned { font-size: .8rem; color: #86efac; }
+.tag.danger { color: #fca5a5; border: 1px solid #7f1d1d; }
+.tag.Veryhard, .tag.Doordie { color: #f87171; }
+.tag.Mixed { color: #c4b5fd; }
+.story-label { display: inline-block; font-size: .8rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: .6px; margin-bottom: 10px; }
+.story-text { color: #d9d3f5; font-style: italic; margin: 0 0 12px; }
+.choice-card { border-color: var(--accent2); }
+.muted { color: var(--muted); }
+.warn { color: #fca5a5; font-weight: 600; }
+.points-box { background: var(--bg2); border-radius: 12px; padding: 10px 16px; margin: 14px auto; max-width: 520px; }
+.points-box p { margin: 6px 0; }
+.gain { color: #86efac; font-weight: 700; font-size: 1.1rem; }
+.penalty { color: #fca5a5; font-weight: 700; }
+.rankup { color: var(--accent); font-weight: 800; font-size: 1.1rem; }
+.badges { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin-bottom: 24px; }
+.badge { background: var(--card); border: 1px solid #332a78; border-radius: var(--radius); padding: 16px; text-align: center; opacity: .5; }
+.badge.got { opacity: 1; border-color: var(--accent); }
+.badge-icon { font-size: 2rem; }
+.badge-name { font-weight: 700; }
+.badge-min { color: var(--muted); font-size: .85rem; }
+td.neg { color: #fca5a5; }
+.rank-pill span { white-space: nowrap; }
+@media (max-width: 600px) {
+  .rank-pill { gap: 8px; padding: 5px 12px; font-size: .8rem; }
+  .rank-next { display: none; }
+  .rank-track { width: 60px; }
+}

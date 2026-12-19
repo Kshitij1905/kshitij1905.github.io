@@ -160,5 +160,206 @@ window.QUIZZES = [
       { q: "Which country is shaped like a boot?", options: ["Spain", "Greece", "Italy", "Portugal"], answer: 2, why: "Italy's peninsula looks like a boot kicking Sicily." },
       { q: "What is the smallest country in the world?", options: ["Monaco", "Vatican City", "San Marino", "Malta"], answer: 1, why: "Vatican City is about 0.44 square kilometres." }
     ]
+  },
+  // ---------- Tier 2: Thinker (50+ points) ----------
+  {
+    id: "expert-logic",
+    tier: 2,
+    title: "Expert Logic",
+    category: "Logic",
+    emoji: "♟️",
+    difficulty: "Hard",
+    description: "15 puzzles for people who've stopped falling for the easy traps.",
+    questions: [
+      { q: "All Bloops are Razzies and all Razzies are Lazzies. Are all Bloops definitely Lazzies?", options: ["Yes", "No", "Only some", "Can't tell"], answer: 0, why: "If every Bloop is a Razzie, and every Razzie is a Lazzie, every Bloop has to be a Lazzie." },
+      { q: "What comes next: 2, 6, 12, 20, 30, ...?", options: ["40", "42", "44", "36"], answer: 1, why: "The gaps grow by 2 each time (4, 6, 8, 10, 12). 30 + 12 = 42." },
+      { q: "A is taller than B. C is shorter than B. D is taller than A. Who is shortest?", options: ["A", "B", "C", "D"], answer: 2, why: "Order from tallest: D, A, B, C." },
+      { q: "Which number doesn't belong: 2, 3, 5, 9, 11?", options: ["2", "3", "9", "11"], answer: 2, why: "All the others are prime. 9 is 3 × 3." },
+      { q: "It takes 6 minutes to cut a log into 3 pieces. How long to cut it into 6 pieces?", options: ["12 minutes", "15 minutes", "18 minutes", "10 minutes"], answer: 1, why: "3 pieces needs 2 cuts, so each cut is 3 minutes. 6 pieces needs 5 cuts: 15 minutes." },
+      { q: "On a game show you pick 1 of 3 doors. The host, who knows where the prize is, opens another door to show it's empty. Should you switch?", options: ["No, it's 50/50", "Yes, switching wins 2 out of 3 times", "No, stick wins 2 out of 3", "It makes no difference"], answer: 1, why: "Your first pick is right only 1/3 of the time, so the other closed door holds the prize 2/3 of the time." },
+      { q: "A father is 4 times as old as his son. In 20 years he'll be twice as old. How old is the son now?", options: ["5", "10", "15", "20"], answer: 1, why: "Son 10, father 40. In 20 years: 30 and 60." },
+      { q: "How many squares of all sizes are on a standard 8×8 chessboard?", options: ["64", "128", "204", "256"], answer: 2, why: "1² + 2² + ... + 8² = 204." },
+      { q: "The day after tomorrow is Sunday. What day was yesterday?", options: ["Wednesday", "Thursday", "Friday", "Saturday"], answer: 1, why: "If the day after tomorrow is Sunday, today is Friday, so yesterday was Thursday." },
+      { q: "A clock gains 5 minutes every hour. It's set right at noon. What does it show at 6 pm real time?", options: ["6:05", "6:25", "6:30", "6:35"], answer: 2, why: "6 hours × 5 minutes = 30 minutes fast." },
+      { q: "Odd one out: square, rectangle, triangle, rhombus.", options: ["Square", "Rectangle", "Triangle", "Rhombus"], answer: 2, why: "The triangle is the only one without four sides." },
+      { q: "What is half of a quarter of 400?", options: ["25", "50", "100", "200"], answer: 1, why: "A quarter of 400 is 100. Half of that is 50." },
+      { q: "If FISH is written as GJTI in a code, how is BIRD written?", options: ["CJSE", "AHQC", "CJRE", "DKTF"], answer: 0, why: "Each letter moves one step forward: B→C, I→J, R→S, D→E." },
+      { q: "Three boxes are labelled Apples, Oranges and Mixed. Every label is wrong. You can take one fruit from one box. Which box do you pick from to fix all the labels?", options: ["Apples", "Oranges", "Mixed", "You can't do it"], answer: 2, why: "The \"Mixed\" box must hold only one kind. One fruit tells you which, and the other two labels follow." },
+      { q: "What comes next: 3, 9, 27, 81, ...?", options: ["162", "243", "216", "324"], answer: 1, why: "Each term is multiplied by 3. 81 × 3 = 243." }
+    ]
+  },
+  {
+    id: "history-deep",
+    tier: 2,
+    title: "History Deep Dive",
+    category: "History",
+    emoji: "📜",
+    difficulty: "Hard",
+    description: "15 questions on revolutions, empires and the people behind them.",
+    questions: [
+      { q: "In which year did the French Revolution begin?", options: ["1689", "1776", "1789", "1815"], answer: 2, why: "It began in 1789 with the storming of the Bastille on 14 July." },
+      { q: "Who founded the Maurya Empire?", options: ["Ashoka", "Chandragupta Maurya", "Bindusara", "Harsha"], answer: 1, why: "Chandragupta Maurya founded it around 321 BCE. Ashoka was his grandson." },
+      { q: "In which year was the Magna Carta sealed?", options: ["1066", "1215", "1415", "1492"], answer: 1, why: "King John agreed to it at Runnymede in 1215." },
+      { q: "Who was the first woman to win a Nobel Prize?", options: ["Marie Curie", "Mother Teresa", "Rosalind Franklin", "Ada Lovelace"], answer: 0, why: "Marie Curie shared the 1903 Nobel Prize in Physics, and won Chemistry in 1911." },
+      { q: "Who won the Battle of Plassey in 1757?", options: ["The Marathas", "The Mughals", "The British East India Company", "The French"], answer: 2, why: "Robert Clive's victory gave the Company control of Bengal." },
+      { q: "Which dynasty built most of the Great Wall of China that stands today?", options: ["Qin", "Han", "Tang", "Ming"], answer: 3, why: "The famous brick-and-stone sections are mostly Ming dynasty work (1368–1644)." },
+      { q: "Who wrote The Communist Manifesto with Friedrich Engels?", options: ["Vladimir Lenin", "Karl Marx", "Joseph Stalin", "Leon Trotsky"], answer: 1, why: "Marx and Engels published it in 1848." },
+      { q: "The Cold War was mainly between the USA and which country?", options: ["China", "Germany", "The Soviet Union", "Japan"], answer: 2, why: "It was a standoff between the USA and the USSR from about 1947 to 1991." },
+      { q: "Which Mughal emperor built the Taj Mahal?", options: ["Akbar", "Babur", "Aurangzeb", "Shah Jahan"], answer: 3, why: "Shah Jahan built it in memory of his wife Mumtaz Mahal." },
+      { q: "In which city was Archduke Franz Ferdinand assassinated in 1914?", options: ["Vienna", "Sarajevo", "Belgrade", "Berlin"], answer: 1, why: "His killing in Sarajevo set off the chain of events that led to World War I." },
+      { q: "In which country did the Renaissance begin?", options: ["France", "England", "Italy", "Spain"], answer: 2, why: "It started in Italian cities like Florence in the 14th century." },
+      { q: "Which ancient people wrote in cuneiform?", options: ["Egyptians", "Sumerians", "Romans", "Aztecs"], answer: 1, why: "Sumerians in Mesopotamia pressed wedge-shaped marks into clay tablets." },
+      { q: "Who was India's first Prime Minister?", options: ["Sardar Patel", "Jawaharlal Nehru", "Rajendra Prasad", "Indira Gandhi"], answer: 1, why: "Nehru served from 1947 until 1964." },
+      { q: "In which country did the Industrial Revolution begin?", options: ["Britain", "Germany", "USA", "France"], answer: 0, why: "It began in Britain in the mid-1700s." },
+      { q: "In which year did the Soviet Union break up?", options: ["1985", "1989", "1991", "1993"], answer: 2, why: "The USSR was dissolved in December 1991." }
+    ]
+  },
+
+  // ---------- Tier 3: Strategist (100+ points) — branching story ----------
+  {
+    id: "cyber-career",
+    tier: 3,
+    type: "story",
+    doOrDie: 0.10,
+    title: "Cyber Security Career Path",
+    category: "Story",
+    emoji: "🛡️",
+    difficulty: "Very hard",
+    description: "Build a career in cyber security. Where you study and what you pick changes the story, and every step gets harder.",
+    scored: 12,
+    start: "start",
+    nodes: {
+      start: { type: "choice", text: "You've just finished school and you want a career in cyber security. First big decision: where do you study?", options: [
+        { text: "Study in India 🇮🇳", next: "in1" },
+        { text: "Study in Australia 🇦🇺", next: "au1" } ] },
+
+      in1: { story: "You're aiming for a top engineering college in India.", q: "Which exam do you need to clear to get into the IITs?", options: ["NEET", "JEE Advanced", "CAT", "GATE"], answer: 1, why: "JEE Main first, then JEE Advanced for IIT admission.", next: "in2" },
+      in2: { story: "First semester. Your security professor starts with the basics.", q: "In security, what does the CIA triad stand for?", options: ["Central Intelligence Agency", "Confidentiality, Integrity, Availability", "Control, Identity, Access", "Cyber, Internet, Antivirus"], answer: 1, why: "Keep data secret, keep it accurate, and keep it reachable.", next: "in3" },
+      in3: { story: "You join the college cyber club and they talk about who handles national incidents.", q: "Which Indian agency responds to cyber security incidents?", options: ["ISRO", "CERT-In", "DRDO", "TRAI"], answer: 1, why: "CERT-In, the Indian Computer Emergency Response Team.", next: "in4" },
+      in4: { story: "Your friend forwards you an SMS: \"Your bank KYC expires today, click here to update.\"", q: "What kind of attack is this?", options: ["Smishing (SMS phishing)", "DDoS", "Ransomware", "SQL injection"], answer: 0, why: "Phishing over SMS is called smishing. Banks don't ask you to click links like that.", next: "spec" },
+
+      au1: { story: "You're applying to universities in Australia.", q: "Which English test do most Australian universities accept?", options: ["SAT", "IELTS", "GRE", "JEE"], answer: 1, why: "IELTS is the most widely accepted. Others like PTE and TOEFL also work.", next: "au2" },
+      au2: { story: "You've got an offer. Time to sort out your visa.", q: "Which visa do international students in Australia usually need?", options: ["Subclass 500 Student visa", "Working Holiday visa", "Tourist visa", "Subclass 189 Skilled visa"], answer: 0, why: "The Subclass 500 Student visa covers full-time study.", next: "au3" },
+      au3: { story: "Week one. Your lecturer runs a quick password test.", q: "Which of these is the strongest password?", options: ["password123", "Sydney2024", "T7#qL!9vR2&m", "qwertyuiop"], answer: 2, why: "Long, random and mixed characters. The others are in every hacker's word list.", next: "au4" },
+      au4: { story: "Your tutor mentions the agency that publishes Australia's security advice.", q: "What is Australia's national cyber security agency called?", options: ["ASIO", "Australian Cyber Security Centre (ACSC)", "CSIRO", "ACMA"], answer: 1, why: "The ACSC, part of the Australian Signals Directorate.", next: "spec" },
+
+      spec: { type: "choice", text: "Second year. Time to specialise. Which path do you take?", options: [
+        { text: "Ethical hacking: break in before the bad guys do 🕵️", next: "eh1" },
+        { text: "Cloud security: defend the systems everyone runs on ☁️", next: "cl1" } ] },
+
+      eh1: { story: "A local company asks you to test their website.", q: "What must you have before you start testing?", options: ["A fast laptop", "Written permission from the owner", "A VPN", "Nothing, it's ethical"], answer: 1, why: "Without written authorisation it's not ethical hacking. It's a crime.", next: "eh2" },
+      eh2: { story: "You start by mapping their network.", q: "Which tool is widely used to scan for open ports?", options: ["Photoshop", "Nmap", "Excel", "Zoom"], answer: 1, why: "Nmap is the standard network scanner.", next: "eh3" },
+      eh3: { story: "On the login page you type  ' OR '1'='1  and you're in without a password.", q: "What vulnerability did you just find?", options: ["Cross-site scripting", "SQL injection", "Brute force", "Phishing"], answer: 1, why: "Your input changed the database query. That's SQL injection.", next: "eh4" },
+      eh4: { story: "Your report impresses them. Your mentor suggests a certification.", q: "Which certification is known for its hands-on 24-hour hacking exam?", options: ["OSCP", "MBA", "CCNA", "PMP"], answer: 0, why: "OSCP (Offensive Security Certified Professional) is famous for its practical exam.", next: "f1" },
+
+      cl1: { story: "Your internship team hosts everything in the cloud.", q: "In the shared responsibility model, who secures the physical data centres?", options: ["You, the customer", "The cloud provider", "Nobody", "The government"], answer: 1, why: "The provider secures the hardware and buildings. You secure what you put on it.", next: "cl2" },
+      cl2: { story: "You find a storage bucket set to public. It holds customer records.", q: "What's the right move?", options: ["Leave it, nobody knows the link", "Make it private and restrict access", "Delete the bucket", "Post about it online"], answer: 1, why: "Lock it down first, then report it so the team can check if data leaked.", next: "cl3" },
+      cl3: { story: "Your manager wants every admin account better protected.", q: "What does MFA stand for?", options: ["Multi-factor authentication", "Main firewall access", "Managed file archive", "Multiple failed attempts"], answer: 0, why: "MFA asks for something you know plus something you have, like a phone code.", next: "cl4" },
+      cl4: { story: "A new hire asks for admin access to everything, just in case.", q: "Which security principle says no?", options: ["Defence in depth", "Least privilege", "Zero day", "Open access"], answer: 1, why: "Give people only the access their job needs.", next: "f1" },
+
+      f1: { story: "Graduation! You're in a job interview. The questions get tougher.", q: "What does a firewall mainly do?", options: ["Speeds up the internet", "Filters network traffic using rules", "Removes viruses from files", "Backs up data"], answer: 1, why: "It allows or blocks traffic based on rules.", next: "f2" },
+      f2: { story: "The interviewer nods and goes deeper.", q: "What is ransomware?", options: ["Free antivirus", "Malware that locks your files and demands payment", "A type of firewall", "A password manager"], answer: 1, why: "It encrypts your data and demands money for the key.", next: "f3" },
+      f3: { story: "A quick technical one.", q: "Which port does HTTPS use by default?", options: ["21", "80", "443", "8080"], answer: 2, why: "HTTP uses 80. HTTPS uses 443.", next: "f4" },
+      f4: { story: "Final question. \"A user's screen shows a Bitcoin ransom note and their files have strange new extensions. What do you do first?\"", q: "Your first move?", options: ["Pay the ransom quickly", "Disconnect the machine from the network", "Restart the computer", "Email everyone in the company"], answer: 1, why: "Isolate it so the ransomware can't spread, then follow the incident plan.", next: null }
+    }
+  },
+
+  {
+    id: "time-traveller",
+    tier: 3,
+    type: "story",
+    doOrDie: 0.10,
+    title: "Time Traveller",
+    category: "Story",
+    emoji: "⏳",
+    difficulty: "Very hard",
+    description: "Your time machine is broken and jumps through history. You choose where it lands, and every answer gets you closer to home.",
+    scored: 12,
+    start: "start",
+    nodes: {
+      start: { type: "choice", text: "Your time machine sparks and the dial spins backwards. It can only hold one destination. Where do you go first?", options: [
+        { text: "Ancient Egypt 🏺", next: "eg1" },
+        { text: "Ancient Rome 🏛️", next: "ro1" } ] },
+
+      eg1: { story: "You land beside the Nile. Crowds bow as a king passes.", q: "What were the kings of ancient Egypt called?", options: ["Emperors", "Pharaohs", "Sultans", "Caesars"], answer: 1, why: "Egyptian rulers were pharaohs.", next: "eg2" },
+      eg2: { story: "A scribe is carving picture symbols into stone.", q: "What is this writing called?", options: ["Cuneiform", "Hieroglyphs", "Sanskrit", "Runes"], answer: 1, why: "Hieroglyphs mixed pictures and sound signs.", next: "eg3" },
+      eg3: { story: "You wonder how anyone in the future reads this.", q: "Which stone helped scholars crack hieroglyphs in the 1820s?", options: ["The Rosetta Stone", "The Blarney Stone", "The Moonstone", "Stonehenge"], answer: 0, why: "It had the same text in hieroglyphs, Demotic and Greek.", next: "eg4" },
+      eg4: { story: "A guide shows you the Valley of the Kings.", q: "Whose almost untouched tomb was found here in 1922?", options: ["Ramesses II", "Cleopatra", "Tutankhamun", "Khufu"], answer: 2, why: "Howard Carter found Tutankhamun's tomb full of treasure.", next: "jump" },
+
+      ro1: { story: "You land in a noisy city full of marble and togas.", q: "What's the huge arena where gladiators fight?", options: ["The Parthenon", "The Colosseum", "The Pantheon", "The Forum"], answer: 1, why: "The Colosseum held around 50,000 people.", next: "ro2" },
+      ro2: { story: "You try to ask for directions.", q: "Which language do the Romans speak?", options: ["Greek", "Italian", "Latin", "Etruscan"], answer: 2, why: "Latin, which later grew into Italian, Spanish, French and more.", next: "ro3" },
+      ro3: { story: "A merchant tells you to avoid a certain seaside town in 79 CE.", q: "Which volcano buried Pompeii?", options: ["Etna", "Vesuvius", "Stromboli", "Olympus"], answer: 1, why: "Mount Vesuvius erupted in 79 CE.", next: "ro4" },
+      ro4: { story: "Everyone's talking about the new ruler.", q: "Who was the first Roman emperor?", options: ["Julius Caesar", "Nero", "Augustus", "Constantine"], answer: 2, why: "Augustus became emperor in 27 BCE. Julius Caesar never held that title.", next: "jump" },
+
+      jump: { type: "choice", text: "The machine lurches forward 1,500 years. You get one more pick before it jumps again.", options: [
+        { text: "The Mughal court in India 🕌", next: "mu1" },
+        { text: "Ming dynasty China 🏯", next: "mi1" } ] },
+
+      mu1: { story: "Courtiers talk about the battle that started it all at Panipat in 1526.", q: "Who founded the Mughal Empire?", options: ["Akbar", "Babur", "Humayun", "Aurangzeb"], answer: 1, why: "Babur won the First Battle of Panipat and founded the empire.", next: "mu2" },
+      mu2: { story: "His grandson is famous for bringing different faiths together at court.", q: "Which emperor was known for religious tolerance?", options: ["Akbar", "Aurangzeb", "Jahangir", "Babur"], answer: 0, why: "Akbar invited scholars of many religions to debate at his court.", next: "mu3" },
+      mu3: { story: "You're invited to the great red sandstone fort in the capital.", q: "The Red Fort stands in which city?", options: ["Agra", "Delhi", "Lahore", "Jaipur"], answer: 1, why: "Shah Jahan built the Red Fort in Delhi.", next: "mu4" },
+      mu4: { story: "Before you leave, you visit a white marble tomb.", q: "In which city is the Taj Mahal?", options: ["Delhi", "Agra", "Lucknow", "Hyderabad"], answer: 1, why: "It's in Agra, on the Yamuna river.", next: "fu1" },
+
+      mi1: { story: "You arrive at a vast walled palace city.", q: "In which city is the Forbidden City?", options: ["Shanghai", "Nanjing", "Beijing", "Xi'an"], answer: 2, why: "The Ming built it in Beijing in the early 1400s.", next: "mi2" },
+      mi2: { story: "Sailors talk about giant treasure ships that reached Africa.", q: "Which admiral led these voyages?", options: ["Zheng He", "Kublai Khan", "Sun Tzu", "Confucius"], answer: 0, why: "Zheng He led seven voyages between 1405 and 1433.", next: "mi3" },
+      mi3: { story: "A trader offers you something the Ming were famous for.", q: "What is it?", options: ["Silk carpets", "Blue-and-white porcelain", "Gold coins", "Glass mirrors"], answer: 1, why: "Ming blue-and-white porcelain was traded around the world.", next: "mi4" },
+      mi4: { story: "You hear the dynasty won't last forever.", q: "Which dynasty replaced the Ming in 1644?", options: ["Han", "Song", "Qing", "Tang"], answer: 2, why: "The Manchu Qing dynasty took over in 1644.", next: "fu1" },
+
+      fu1: { story: "The machine finally heads for the future. It stops in July 1969, and everyone's glued to the TV.", q: "Where has Apollo 11 just landed?", options: ["Mars", "The Moon", "Venus", "The space station"], answer: 1, why: "Armstrong and Aldrin landed on the Moon on 20 July 1969.", next: "fu2" },
+      fu2: { story: "Another jump. A lab in 1928, where a scientist is staring at mouldy dishes.", q: "What has Alexander Fleming just discovered?", options: ["Insulin", "Penicillin", "Vaccines", "X-rays"], answer: 1, why: "Mould killing bacteria led to penicillin, the first antibiotic.", next: "fu3" },
+      fu3: { story: "1543. A book claims something shocking about the sky.", q: "Who argued that the Earth goes around the Sun?", options: ["Ptolemy", "Copernicus", "Aristotle", "Newton"], answer: 1, why: "Nicolaus Copernicus published his Sun-centred model in 1543.", next: "fu4" },
+      fu4: { story: "One last jump: 1989, a lab in Switzerland. Get this right and you're home.", q: "What is Tim Berners-Lee inventing?", options: ["The smartphone", "Email", "The World Wide Web", "Bluetooth"], answer: 2, why: "He proposed the Web at CERN in 1989.", next: null }
+    }
+  },
+
+  // ---------- Tier 4: Mastermind (200+ points) ----------
+  {
+    id: "science-tech-expert",
+    tier: 4,
+    doOrDie: 0.10,
+    title: "Science & Tech Mastermind",
+    category: "Science",
+    emoji: "🚀",
+    difficulty: "Very hard",
+    description: "20 questions on physics, chemistry, biology and computing. Score under half and you lose 10% of your points.",
+    questions: [
+      { q: "What does HTTP stand for?", options: ["HyperText Transfer Protocol", "High Tech Transfer Process", "HyperText Tool Program", "Home Terminal Transfer Protocol"], answer: 0, why: "It's the protocol web pages travel over." },
+      { q: "What is binary 1010 in decimal?", options: ["8", "10", "12", "1010"], answer: 1, why: "8 + 0 + 2 + 0 = 10." },
+      { q: "Which particle carries a negative charge?", options: ["Proton", "Neutron", "Electron", "Photon"], answer: 2, why: "Electrons are negative, protons positive, neutrons neutral." },
+      { q: "Who developed the theory of general relativity?", options: ["Isaac Newton", "Albert Einstein", "Niels Bohr", "Stephen Hawking"], answer: 1, why: "Einstein published it in 1915." },
+      { q: "What is the chemical formula of table salt?", options: ["NaCl", "KCl", "NaOH", "CaCO₃"], answer: 0, why: "Sodium chloride: one sodium, one chlorine." },
+      { q: "What does CPU stand for?", options: ["Central Processing Unit", "Computer Power Unit", "Core Program Utility", "Central Peripheral Unit"], answer: 0, why: "The CPU runs a computer's instructions." },
+      { q: "What is the pH of pure water at 25°C?", options: ["0", "5", "7", "14"], answer: 2, why: "Pure water is neutral, pH 7." },
+      { q: "Which planet is closest to the Sun?", options: ["Venus", "Mercury", "Mars", "Earth"], answer: 1, why: "Mercury orbits closest." },
+      { q: "What is the unit of electrical resistance?", options: ["Volt", "Ampere", "Ohm", "Watt"], answer: 2, why: "Resistance is measured in ohms (Ω)." },
+      { q: "What does DNA stand for?", options: ["Deoxyribonucleic acid", "Dinitrogen acid", "Dual nucleus amino", "Deoxy nitric acid"], answer: 0, why: "Deoxyribonucleic acid carries genetic instructions." },
+      { q: "How many bits are in a byte?", options: ["4", "8", "16", "32"], answer: 1, why: "One byte is 8 bits." },
+      { q: "Which metal is liquid at room temperature?", options: ["Iron", "Mercury", "Aluminium", "Sodium"], answer: 1, why: "Mercury melts at about −39°C." },
+      { q: "About how long does sunlight take to reach Earth?", options: ["8 seconds", "8 minutes", "8 hours", "8 days"], answer: 1, why: "Roughly 8 minutes 20 seconds." },
+      { q: "Which language is mainly used to style web pages?", options: ["Python", "CSS", "SQL", "C++"], answer: 1, why: "HTML gives structure, CSS gives the look." },
+      { q: "What is absolute zero in Celsius?", options: ["−100°C", "−173.15°C", "−273.15°C", "0°C"], answer: 2, why: "0 kelvin is −273.15°C." },
+      { q: "What is hexadecimal FF in decimal?", options: ["15", "128", "255", "256"], answer: 2, why: "15 × 16 + 15 = 255." },
+      { q: "What does Newton's third law say?", options: ["F = ma", "Objects stay still unless pushed", "Every action has an equal and opposite reaction", "Energy can't be destroyed"], answer: 2, why: "Push on something and it pushes back just as hard." },
+      { q: "Which blood cells fight infection?", options: ["Red blood cells", "White blood cells", "Platelets", "Plasma"], answer: 1, why: "White blood cells are your immune system's soldiers." },
+      { q: "What does RAM stand for?", options: ["Read Access Memory", "Random Access Memory", "Rapid Action Module", "Run All Memory"], answer: 1, why: "RAM holds what the computer is working on right now." },
+      { q: "Which layer of the atmosphere holds the ozone layer?", options: ["Troposphere", "Stratosphere", "Mesosphere", "Thermosphere"], answer: 1, why: "The ozone layer sits in the stratosphere, about 15–35 km up." }
+    ]
+  },
+
+  // ---------- Tier 5: Elite (400+ points) ----------
+  {
+    id: "elite-gauntlet",
+    tier: 5,
+    doOrDie: 0.20,
+    type: "gauntlet",
+    title: "The Elite Gauntlet",
+    category: "Mixed",
+    emoji: "🏆",
+    difficulty: "Do or die",
+    description: "30 random questions from every hard quiz. Score under half and you lose 20% of your points.",
+    count: 30,
+    from: ["hard-teasers", "expert-logic", "history-deep", "science-tech-expert"],
+    questions: []
   }
 ];
+
